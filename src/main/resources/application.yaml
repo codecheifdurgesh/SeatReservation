@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: SeatReservation
+  datasource:
+    url: jdbc:postgresql://localhost:5432/my_database
+    username: durgeshchaubey
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
